@@ -589,7 +589,9 @@ async function geocodeLocation(locationName) {
 }
 
 async function fetchHistoricalSnow(lat, lon, date) {
-    const url = `https://archive-api.open-meteo.com/v1/archive?latitude=${lat}&longitude=${lon}&start_date=${date}&end_date=${date}&daily=snow_depth_max&timezone=UTC`;
+    // timezone=auto: the daily max covers the picked date at the place itself,
+    // not the UTC day, which can be many hours off from it.
+    const url = `https://archive-api.open-meteo.com/v1/archive?latitude=${lat}&longitude=${lon}&start_date=${date}&end_date=${date}&daily=snow_depth_max&timezone=auto`;
     const response = await fetch(url);
     if (!response.ok) throw new Error('Weather archive request failed');
     const data = await response.json();
