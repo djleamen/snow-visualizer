@@ -2,8 +2,6 @@
 
 An interactive web application that visualizes snow depth in 3D perspective by comparing it with real-world objects.
 
-![3 ft of snow next to an average person](docs/screenshot.png)
-
 ## Features
 
 - **Interactive 3D Visualization**: Fully interactive 3D scene with orbit controls
