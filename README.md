@@ -2,6 +2,8 @@
 
 An interactive web application that visualizes snow depth in 3D perspective by comparing it with real-world objects.
 
+![3 ft of snow next to an average person](docs/screenshot.png)
+
 ## Features
 
 - **Interactive 3D Visualization**: Fully interactive 3D scene with orbit controls
@@ -21,7 +23,7 @@ An interactive web application that visualizes snow depth in 3D perspective by c
 
 ## How to Use
 
-1. Open `index.html` in a modern web browser
+1. Open `index.html` in a modern web browser. You need an internet connection, because Three.js loads from a CDN
 2. Enter a snow depth value or click a preset button
 3. Select your preferred unit (cm, inches, ft, m)
 4. Choose a reference object for comparison
@@ -47,4 +49,4 @@ Works in all modern browsers that support WebGL:
 
 ## License
 
-MIT License - feel free to use and modify!
+[MIT](LICENSE). Feel free to use and modify!
